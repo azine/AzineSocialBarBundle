@@ -51,3 +51,11 @@ jobs:
           --fail-on-phpunit-notice
           --fail-on-notice
           --fail-on-skipped
+      - name: Load bundle services without development dependencies
+        run: |
+          composer install --no-dev --prefer-dist
+          php -r '
+            require "vendor/autoload.php";
+            $container = new Symfony\Component\DependencyInjection\ContainerBuilder();
+            (new Azine\SocialBarBundle\DependencyInjection\AzineSocialBarExtension())->load([[]], $container);
+          '

@@ -22,12 +22,12 @@
         "symfony/dependency-injection": "^7.4",
         "symfony/http-kernel": "^7.4.24",
         "symfony/twig-bundle": "^7.4",
+        "symfony/yaml": "^7.4.23",
         "twig/twig": "^3.31.1"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.90",
-        "phpunit/phpunit": "^12.0",
-        "symfony/yaml": "^7.4.23"
+        "phpunit/phpunit": "^12.0"
     },
     "autoload": {
         "psr-4": {
